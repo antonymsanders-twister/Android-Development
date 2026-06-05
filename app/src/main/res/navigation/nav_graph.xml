@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_dashboard">
+
+    <fragment
+        android:id="@+id/navigation_dashboard"
+        android:name="com.homedevicetracker.ui.dashboard.DashboardFragment"
+        android:label="Dashboard"/>
+
+    <fragment
+        android:id="@+id/navigation_devices"
+        android:name="com.homedevicetracker.ui.devices.DeviceListFragment"
+        android:label="Devices"/>
+
+    <fragment
+        android:id="@+id/navigation_subscribers"
+        android:name="com.homedevicetracker.ui.subscribers.SubscriberListFragment"
+        android:label="Subscribers"/>
+
+    <fragment
+        android:id="@+id/navigation_alerts"
+        android:name="com.homedevicetracker.ui.alerts.AlertLogFragment"
+        android:label="Alert Log"/>
+
+    <fragment
+        android:id="@+id/navigation_settings"
+        android:name="com.homedevicetracker.ui.settings.SettingsFragment"
+        android:label="Settings"/>
+</navigation>

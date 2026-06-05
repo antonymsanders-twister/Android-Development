@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory android:title="Email Settings (SMTP)">
+        <EditTextPreference
+            android:key="smtp_host"
+            android:title="SMTP Host"
+            android:summary="e.g. smtp.gmail.com"
+            android:defaultValue="smtp.gmail.com"
+            app:useSimpleSummaryProvider="true"/>
+        <EditTextPreference
+            android:key="smtp_port"
+            android:title="SMTP Port"
+            android:summary="Default: 587 (TLS)"
+            android:defaultValue="587"
+            android:inputType="number"
+            app:useSimpleSummaryProvider="true"/>
+        <EditTextPreference
+            android:key="smtp_username"
+            android:title="Email Address"
+            android:summary="Your Gmail address"
+            android:inputType="textEmailAddress"
+            app:useSimpleSummaryProvider="true"/>
+        <EditTextPreference
+            android:key="smtp_password"
+            android:title="App Password"
+            android:summary="Gmail App Password (not your regular password)"
+            android:inputType="textPassword"
+            app:useSimpleSummaryProvider="false"/>
+        <EditTextPreference
+            android:key="smtp_from_name"
+            android:title="Sender Name"
+            android:defaultValue="Home Device Tracker"
+            app:useSimpleSummaryProvider="true"/>
+        <SwitchPreferenceCompat
+            android:key="smtp_use_tls"
+            android:title="Use TLS"
+            android:defaultValue="true"/>
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Scanning">
+        <SwitchPreferenceCompat
+            android:key="auto_start_on_boot"
+            android:title="Start on Boot"
+            android:summary="Automatically start scanning when device boots"
+            android:defaultValue="true"/>
+    </PreferenceCategory>
+
+</PreferenceScreen>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Home Device Tracker</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_devices">Devices</string>
+    <string name="title_subscribers">Subscribers</string>
+    <string name="title_alerts">Alert Log</string>
+    <string name="title_settings">Settings</string>
+</resources>

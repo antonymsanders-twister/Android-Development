@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="status_home">#4CAF50</color>
+    <color name="status_away">#F44336</color>
+    <color name="status_unknown">#9E9E9E</color>
+    <color name="md_theme_light_primary">#1565C0</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_primaryContainer">#D6E4FF</color>
+    <color name="md_theme_light_secondary">#575E71</color>
+    <color name="md_theme_light_background">#FAFCFF</color>
+    <color name="md_theme_light_surface">#FAFCFF</color>
+    <color name="md_theme_dark_primary">#AAC7FF</color>
+    <color name="md_theme_dark_onPrimary">#0A2E77</color>
+    <color name="md_theme_dark_background">#1A1C1E</color>
+    <color name="md_theme_dark_surface">#1A1C1E</color>
+</resources>
