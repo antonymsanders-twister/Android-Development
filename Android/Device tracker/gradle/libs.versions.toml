@@ -1,0 +1,71 @@
+[versions]
+agp                     = "8.4.0"
+kotlin                  = "2.0.0"
+ksp                     = "2.0.0-1.0.21"
+compose-bom             = "2024.06.00"
+hilt                    = "2.51.1"
+hilt-navigation-compose = "1.2.0"
+room                    = "2.6.1"
+navigation-compose      = "2.7.7"
+lifecycle               = "2.8.2"
+coroutines              = "1.8.1"
+work-manager            = "2.9.0"
+hilt-work               = "1.2.0"
+kotlinx-serialization   = "1.7.1"
+datastore               = "1.1.1"
+junit                   = "4.13.2"
+mockk                   = "1.13.11"
+turbine                 = "1.1.0"
+truth                   = "1.4.2"
+coroutines-test         = "1.8.1"
+arch-core-test          = "2.2.0"
+
+[libraries]
+kotlin-stdlib                = { module = "org.jetbrains.kotlin:kotlin-stdlib", version.ref = "kotlin" }
+kotlinx-serialization        = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinx-serialization" }
+kotlinx-coroutines           = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "coroutines" }
+
+compose-bom                  = { module = "androidx.compose:compose-bom", version.ref = "compose-bom" }
+compose-ui                   = { module = "androidx.compose.ui:ui" }
+compose-ui-tooling           = { module = "androidx.compose.ui:ui-tooling" }
+compose-ui-tooling-preview   = { module = "androidx.compose.ui:ui-tooling-preview" }
+compose-material3            = { module = "androidx.compose.material3:material3" }
+compose-material-icons       = { module = "androidx.compose.material:material-icons-extended" }
+compose-activity             = { module = "androidx.activity:activity-compose", version = "1.9.0" }
+
+navigation-compose           = { module = "androidx.navigation:navigation-compose", version.ref = "navigation-compose" }
+
+lifecycle-viewmodel-ktx      = { module = "androidx.lifecycle:lifecycle-viewmodel-ktx", version.ref = "lifecycle" }
+lifecycle-viewmodel-compose  = { module = "androidx.lifecycle:lifecycle-viewmodel-compose", version.ref = "lifecycle" }
+lifecycle-runtime-compose    = { module = "androidx.lifecycle:lifecycle-runtime-compose", version.ref = "lifecycle" }
+
+hilt-android                 = { module = "com.google.dagger:hilt-android", version.ref = "hilt" }
+hilt-compiler                = { module = "com.google.dagger:hilt-android-compiler", version.ref = "hilt" }
+hilt-navigation-compose      = { module = "androidx.hilt:hilt-navigation-compose", version.ref = "hilt-navigation-compose" }
+hilt-work                    = { module = "androidx.hilt:hilt-work", version.ref = "hilt-work" }
+hilt-work-compiler           = { module = "androidx.hilt:hilt-compiler", version.ref = "hilt-work" }
+
+room-runtime                 = { module = "androidx.room:room-runtime", version.ref = "room" }
+room-ktx                     = { module = "androidx.room:room-ktx", version.ref = "room" }
+room-compiler                = { module = "androidx.room:room-compiler", version.ref = "room" }
+
+work-runtime-ktx             = { module = "androidx.work:work-runtime-ktx", version.ref = "work-manager" }
+datastore-preferences        = { module = "androidx.datastore:datastore-preferences", version.ref = "datastore" }
+
+junit                        = { module = "junit:junit", version.ref = "junit" }
+mockk                        = { module = "io.mockk:mockk", version.ref = "mockk" }
+turbine                      = { module = "app.cash.turbine:turbine", version.ref = "turbine" }
+truth                        = { module = "com.google.truth:truth", version.ref = "truth" }
+coroutines-test              = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-test", version.ref = "coroutines-test" }
+arch-core-test               = { module = "androidx.arch.core:core-testing", version.ref = "arch-core-test" }
+compose-ui-test              = { module = "androidx.compose.ui:ui-test-junit4" }
+compose-ui-test-manifest     = { module = "androidx.compose.ui:ui-test-manifest" }
+room-testing                 = { module = "androidx.room:room-testing", version.ref = "room" }
+
+[plugins]
+android-application     = { id = "com.android.application", version.ref = "agp" }
+kotlin-android          = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+kotlin-serialization    = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
+kotlin-compose          = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+ksp                     = { id = "com.google.devtools.ksp", version.ref = "ksp" }
+hilt                    = { id = "com.google.dagger.hilt.android", version.ref = "hilt" }
